@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAXIMUM EFFORT GYM — Eat. Lift. Conquer.</title>
+<style>
+  :root{--gold:#d4af37;--gold2:#f5d76e;--black:#0a0a0a;--coal:#141414;--card:#1b1b1b;--text:#f2ead2;--muted:#b8ab84}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--black);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  header{background:linear-gradient(180deg,#000,#141414);border-bottom:3px solid var(--gold);text-align:center;padding:64px 20px 48px}
+  header .crown{font-size:44px}
+  h1{font-size:clamp(38px,7vw,72px);letter-spacing:4px;color:var(--gold);text-transform:uppercase;text-shadow:0 0 24px rgba(212,175,55,.35)}
+  header p{color:var(--muted);font-style:italic;font-size:clamp(16px,2.5vw,22px);margin-top:10px}
+  nav{position:sticky;top:0;background:#000;border-bottom:1px solid var(--gold);padding:12px;text-align:center;z-index:10}
+  nav a{color:var(--gold2);text-decoration:none;margin:0 12px;font-size:15px;letter-spacing:1px;text-transform:uppercase}
+  nav a:hover{color:#fff}
+  section{max-width:1050px;margin:0 auto;padding:56px 22px}
+  h2{color:var(--gold);font-size:clamp(26px,4vw,38px);text-transform:uppercase;letter-spacing:2px;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:22px}
+  h3{color:var(--gold2);margin:18px 0 8px;font-size:21px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid #3a3a3a;border-top:4px solid var(--gold);border-radius:10px;padding:22px}
+  .card ul{margin-left:18px}
+  .card li{margin:6px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--coal)}
+  th{background:var(--gold);color:#000;padding:11px;text-align:left}
+  td{padding:10px 11px;border-bottom:1px solid #333}
+  tr:hover td{background:#1e1e1e}
+  .tag{display:inline-block;background:var(--gold);color:#000;font-weight:bold;border-radius:20px;padding:2px 12px;font-size:13px;margin-bottom:8px}
+  .calc{background:linear-gradient(145deg,#1b1b1b,#0d0d0d);border:2px solid var(--gold);border-radius:14px;padding:28px}
+  .calc label{display:block;margin:12px 0 4px;color:var(--gold2)}
+  .calc input,.calc select{width:100%;padding:10px;background:#000;border:1px solid var(--gold);color:var(--text);border-radius:6px;font-size:16px}
+  .calc button{margin-top:20px;background:var(--gold);color:#000;border:none;padding:13px 30px;font-size:17px;font-weight:bold;letter-spacing:1px;border-radius:8px;cursor:pointer;text-transform:uppercase}
+  .calc button:hover{background:var(--gold2)}
+  #result{margin-top:20px;font-size:18px;color:var(--gold2);white-space:pre-line}
+  .quote{text-align:center;font-size:clamp(20px,3.5vw,30px);font-style:italic;color:var(--gold2);padding:30px 10px}
+  footer{background:#000;border-top:3px solid var(--gold);text-align:center;padding:28px;color:var(--muted)}
+  .gold{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="crown">👑</div>
+  <h1>Maximum Effort Gym</h1>
+  <p>Eat like a king. Train like a beast. Recover like royalty.</p>
+</header>
+<nav>
+  <a href="#bulking">Bulking</a><a href="#cutting">Cutting</a><a href="#macros">Macros</a>
+  <a href="#vitamins">Vitamins</a><a href="#meals">Meal Plans</a><a href="#calculator">Calculator</a>
+</nav>
+
+<section id="bulking">
+  <h2>🍗 Bulking — Build the Empire</h2>
+  <p>A bulk is a controlled calorie surplus (+300 to +500 kcal above maintenance) so your body has the bricks to build muscle. Eat big, but eat smart — dirty calories build a belly, golden calories build a physique.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">PROTEIN POWERHOUSES</span>
+      <ul><li>Eggs — nature's perfect protein, cheap and complete</li><li>Chicken thighs &amp; beef mince (80/20)</li><li>Salmon &amp; fatty fish — protein + omega-3</li><li>Greek yoghurt &amp; cottage cheese</li><li>Whey shakes between meals</li></ul></div>
+    <div class="card"><span class="tag">CALORIE-DENSE CARBS</span>
+      <ul><li>Oats with peanut butter &amp; banana</li><li>Rice, pasta, potatoes — big portions</li><li>Bagels, wraps &amp; wholegrain bread</li><li>Granola &amp; trail mix</li><li>Olive oil on everything (+120 kcal per spoon)</li></ul></div>
+    <div class="card"><span class="tag">GOLDEN FATS</span>
+      <ul><li>Peanut &amp; almond butter</li><li>Avocado, nuts &amp; seeds</li><li>Cheese &amp; full-fat dairy</li><li>Dark chocolate (85%)</li><li>Homemade mass shakes: oats + milk + banana + PB</li></ul></div>
+  </div>
+</section>
+
+<section id="cutting">
+  <h2>🔪 Cutting — Chisel the Statue</h2>
+  <p>A cut is a controlled deficit (−300 to −500 kcal) with protein kept HIGH so you lose fat, not muscle. Hunger is managed with volume: big plates, low calories.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">LEAN PROTEINS</span>
+      <ul><li>Chicken &amp; turkey breast</li><li>White fish &amp; tuna in water</li><li>Egg whites + whole eggs</li><li>Skyr / 0% Greek yoghurt</li><li>Lean beef &amp; prawns</li></ul></div>
+    <div class="card"><span class="tag">VOLUME FOODS</span>
+      <ul><li>Broccoli, spinach, courgette, peppers</li><li>Salads the size of a helmet</li><li>Berries — sweet, low calorie</li><li>Cauliflower rice &amp; konjac noodles</li><li>Air-popped popcorn for snacking</li></ul></div>
+    <div class="card"><span class="tag">CUTTING RULES</span>
+      <ul><li>Protein first at every meal</li><li>No liquid calories — water, black coffee, zero drinks</li><li>Weigh food; guessing is lying</li><li>Sleep 7–9 h: poor sleep = more hunger, less muscle</li><li>10k steps a day melts fat quietly</li></ul></div>
+  </div>
+</section>
+
+<section id="macros">
+  <h2>⚖️ The Macros — Your Daily Budget</h2>
+  <table>
+    <tr><th>Nutrient</th><th>Bulking</th><th>Cutting</th><th>Why it matters</th></tr>
+    <tr><td><b>Protein</b></td><td>1.8–2.2 g / kg bodyweight</td><td>2.2–2.6 g / kg</td><td>Builds &amp; protects muscle</td></tr>
+    <tr><td><b>Carbohydrates</b></td><td>4–6 g / kg</td><td>2–3.5 g / kg</td><td>Fuel for training &amp; recovery</td></tr>
+    <tr><td><b>Fats</b></td><td>0.8–1 g / kg</td><td>0.6–0.8 g / kg</td><td>Hormones, joints, vitamins A/D/E/K</td></tr>
+    <tr><td><b>Water</b></td><td colspan="2">30–40 ml / kg — more when sweating</td><td>Performance drops at just 2% dehydration</td></tr>
+    <tr><td><b>Fibre</b></td><td colspan="2">25–38 g per day</td><td>Gut health, fullness, steady energy</td></tr>
+  </table>
+</section>
+
+<section id="vitamins">
+  <h2>💊 Vitamins &amp; Minerals — The Royal Court</h2>
+  <table>
+    <tr><th>Nutrient</th><th>What it does</th><th>Best food sources</th></tr>
+    <tr><td>Vitamin D</td><td>Testosterone support, bones, immunity</td><td>Sunlight, salmon, eggs, fortified dairy</td></tr>
+    <tr><td>B12</td><td>Energy &amp; red blood cells</td><td>Beef, eggs, fish, dairy</td></tr>
+    <tr><td>Iron</td><td>Oxygen delivery = endurance</td><td>Red meat, spinach, lentils (+ vitamin C helps absorption)</td></tr>
+    <tr><td>Magnesium</td><td>Muscle function, sleep quality</td><td>Nuts, dark chocolate, bananas, whole grains</td></tr>
+    <tr><td>Zinc</td><td>Recovery &amp; hormone health</td><td>Beef, oysters, pumpkin seeds</td></tr>
+    <tr><td>Vitamin C</td><td>Collagen for joints, immunity</td><td>Peppers, citrus, kiwi, broccoli</td></tr>
+    <tr><td>Omega-3</td><td>Less inflammation, happy joints &amp; brain</td><td>Salmon, mackerel, sardines, walnuts</td></tr>
+    <tr><td>Creatine (not a vitamin — a king)</td><td>The most proven strength supplement: 5 g daily</td><td>Red meat &amp; fish, or creatine monohydrate</td></tr>
+    <tr><td>Calcium</td><td>Bone strength under heavy loads</td><td>Milk, cheese, yoghurt, sardines</td></tr>
+    <tr><td>Potassium</td><td>Muscle contractions, blood pressure</td><td>Bananas, potatoes, beans, avocado</td></tr>
+  </table>
+  <p class="gold">Golden rule: food first. Supplements only fill gaps — they never replace meals.</p>
+</section>
+
+<section id="meals">
+  <h2>🍽️ Sample Days</h2>
+  <div class="grid">
+    <div class="card"><h3>👑 Bulking Day (~3,500 kcal)</h3>
+      <ul><li><b>Breakfast:</b> 4 eggs, oats with PB, banana, whole milk</li>
+      <li><b>Lunch:</b> Rice bowl — chicken thighs, avocado, cheese, olive oil</li>
+      <li><b>Pre-workout:</b> Bagel with jam + whey shake</li>
+      <li><b>Dinner:</b> Beef pasta bake, garlic bread, salad</li>
+      <li><b>Evening:</b> Greek yoghurt, granola, honey, dark chocolate</li></ul></div>
+    <div class="card"><h3>🗡️ Cutting Day (~2,000 kcal)</h3>
+      <ul><li><b>Breakfast:</b> Egg-white omelette, spinach, 1 slice toast</li>
+      <li><b>Lunch:</b> Giant chicken salad, light dressing</li>
+      <li><b>Pre-workout:</b> Skyr with berries + black coffee</li>
+      <li><b>Dinner:</b> White fish, cauliflower rice, broccoli</li>
+      <li><b>Evening:</b> Casein pudding or cottage cheese</li></ul></div>
+  </div>
+  <div class="quote">“Nobody ever built a throne out of excuses.”</div>
+</section>
+
+<section id="calculator">
+  <h2>🧮 The Golden Calculator</h2>
+  <div class="calc">
+    <label>Bodyweight (kg)</label><input type="number" id="w" placeholder="e.g. 85">
+    <label>Height (cm)</label><input type="number" id="h" placeholder="e.g. 183">
+    <label>Age</label><input type="number" id="a" placeholder="e.g. 27">
+    <label>Activity</label>
+    <select id="act">
+      <option value="1.2">Desk life (little exercise)</option>
+      <option value="1.375">Light (1–3 workouts/week)</option>
+      <option value="1.55" selected>Moderate (3–5 workouts/week)</option>
+      <option value="1.725">Heavy (6–7 workouts/week)</option>
+      <option value="1.9">Maximum Effort (twice a day / physical job)</option>
+    </select>
+    <button onclick="calc()">Calculate My Targets</button>
+    <div id="result"></div>
+  </div>
+</section>
+
+<footer>
+  <p>👑 MAXIMUM EFFORT GYM 👑<br>Train hard. Eat gold. This site gives general nutrition information, not medical advice.</p>
+</footer>
+<script>
+function calc(){
+  var w=+document.getElementById('w').value, h=+document.getElementById('h').value,
+      a=+document.getElementById('a').value, act=+document.getElementById('act').value;
+  if(!w||!h||!a){document.getElementById('result').textContent='Fill in weight, height and age first, champ.';return;}
+  var bmr=10*w+6.25*h-5*a+5, tdee=Math.round(bmr*act);
+  var bulk=tdee+400, cut=tdee-400;
+  var pBulk=Math.round(w*2), pCut=Math.round(w*2.4);
+  document.getElementById('result').textContent=
+    'Maintenance: '+tdee+' kcal/day\n'+
+    '👑 Bulking target: '+bulk+' kcal — protein ~'+pBulk+' g/day\n'+
+    '🗡️ Cutting target: '+cut+' kcal — protein ~'+pCut+' g/day\n'+
+    '💧 Water: ~'+(w*35/1000).toFixed(1)+' L/day';
+}
+</script>
+</body>
+</html>
