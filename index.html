@@ -122,40 +122,41 @@
             body { background: #131e33 !important; }
             .a4-page { background-color: #131e33 !important; box-shadow: none !important; }
         }
-        /* Elegant print theme (added 2026-12-28): clean paper look for print preview */
+        /* Print theme (Master's spec, 2026-12-28): exactly 2 A4 pages, black on white, NO colours */
         @media print {
-            body { background: #ffffff !important; }
-            .a4-page {
-                background: #ffffff !important;
-                background-color: #ffffff !important;
+            @page { size: A4 portrait; margin: 0; }
+            html, body { background: #ffffff !important; margin: 0 !important; padding: 0 !important; }
+            body { gap: 0 !important; display: block !important; }
+            .a4-page, .a4-page * {
+                color: #000000 !important;
+                -webkit-text-fill-color: #000000 !important;
+                background: transparent !important;
+                background-color: transparent !important;
                 background-image: none !important;
-                color: #0f172a !important;
-                border: none !important;
                 box-shadow: none !important;
-            }
-            .a4-page [class*="blur"] { display: none !important; }
-            .a4-page .text-white { color: #0f172a !important; }
-            .a4-page .text-slate-200 { color: #1e293b !important; }
-            .a4-page .text-slate-300 { color: #1e293b !important; }
-            .a4-page .text-slate-400 { color: #334155 !important; }
-            .a4-page .text-slate-500 { color: #475569 !important; }
-            .a4-page .text-slate-600 { color: #475569 !important; }
-            .a4-page .text-cyan-300 { color: #155e75 !important; }
-            .a4-page .text-cyan-400 { color: #0e7490 !important; }
-            .a4-page .bg-slate-900, .a4-page .bg-slate-950, .a4-page .bg-slate-800,
-            .a4-page .bg-slate-700, .a4-page .bg-cyan-950\/60 {
-                background: #eef4f8 !important;
-                background-color: #eef4f8 !important;
-            }
-            .a4-page .bg-cyan-500\/10, .a4-page .bg-cyan-500\/15 { background: #e0f2f7 !important; }
-            .a4-page .editable-field { border-bottom: 1px solid #cbd5e1 !important; }
-            .a4-page .text-transparent {
-                color: #0e7490 !important;
-                -webkit-text-fill-color: #0e7490 !important;
-                background: none !important;
+                text-shadow: none !important;
                 -webkit-background-clip: initial !important;
                 background-clip: initial !important;
             }
+            .a4-page {
+                background: #ffffff !important;
+                background-color: #ffffff !important;
+                width: 210mm !important;
+                height: 295mm !important;
+                max-height: 295mm !important;
+                overflow: hidden !important;
+                border: none !important;
+                border-radius: 0 !important;
+                margin: 0 !important;
+                page-break-after: always;
+                break-after: page;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            .a4-page:last-of-type { page-break-after: auto; break-after: auto; }
+            .a4-page [class*="blur"] { display: none !important; }
+            .a4-page .border-cyan-500\/30, .a4-page [class*="border-"] { border-color: #000000 !important; }
+            .a4-page .editable-field { border-bottom: 1px solid #000000 !important; }
         }
     </style>
 </head>
