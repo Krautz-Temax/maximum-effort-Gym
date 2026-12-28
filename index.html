@@ -122,6 +122,41 @@
             body { background: #131e33 !important; }
             .a4-page { background-color: #131e33 !important; box-shadow: none !important; }
         }
+        /* Elegant print theme (added 2026-12-28): clean paper look for print preview */
+        @media print {
+            body { background: #ffffff !important; }
+            .a4-page {
+                background: #ffffff !important;
+                background-color: #ffffff !important;
+                background-image: none !important;
+                color: #0f172a !important;
+                border: none !important;
+                box-shadow: none !important;
+            }
+            .a4-page [class*="blur"] { display: none !important; }
+            .a4-page .text-white { color: #0f172a !important; }
+            .a4-page .text-slate-200 { color: #1e293b !important; }
+            .a4-page .text-slate-300 { color: #1e293b !important; }
+            .a4-page .text-slate-400 { color: #334155 !important; }
+            .a4-page .text-slate-500 { color: #475569 !important; }
+            .a4-page .text-slate-600 { color: #475569 !important; }
+            .a4-page .text-cyan-300 { color: #155e75 !important; }
+            .a4-page .text-cyan-400 { color: #0e7490 !important; }
+            .a4-page .bg-slate-900, .a4-page .bg-slate-950, .a4-page .bg-slate-800,
+            .a4-page .bg-slate-700, .a4-page .bg-cyan-950\/60 {
+                background: #eef4f8 !important;
+                background-color: #eef4f8 !important;
+            }
+            .a4-page .bg-cyan-500\/10, .a4-page .bg-cyan-500\/15 { background: #e0f2f7 !important; }
+            .a4-page .editable-field { border-bottom: 1px solid #cbd5e1 !important; }
+            .a4-page .text-transparent {
+                color: #0e7490 !important;
+                -webkit-text-fill-color: #0e7490 !important;
+                background: none !important;
+                -webkit-background-clip: initial !important;
+                background-clip: initial !important;
+            }
+        }
     </style>
 </head>
 <body>
