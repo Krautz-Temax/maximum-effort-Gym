@@ -93,6 +93,35 @@
                 border-bottom: none !important;
             }
         }
+        /* Readability + snazzy theme (added 2026-12-28) */
+        body {
+            background:
+                radial-gradient(1100px 550px at 15% -5%, rgba(0, 240, 255, 0.14), transparent 60%),
+                radial-gradient(900px 500px at 90% 110%, rgba(255, 0, 85, 0.10), transparent 60%),
+                linear-gradient(160deg, #0d1528 0%, #0a1020 55%, #0d1322 100%) !important;
+        }
+        .a4-page {
+            background-color: #131e33 !important;
+            background-image:
+                radial-gradient(circle at 12% 12%, rgba(0, 240, 255, 0.13) 0%, transparent 45%),
+                radial-gradient(circle at 88% 88%, rgba(255, 0, 85, 0.09) 0%, transparent 45%),
+                linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px) !important;
+            border: 1px solid rgba(0, 240, 255, 0.55) !important;
+            box-shadow: 0 0 0 1px rgba(0, 240, 255, 0.12), 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 42px rgba(0, 240, 255, 0.20) !important;
+        }
+        .a4-page .text-slate-200 { color: #f1f5f9 !important; }
+        .a4-page .text-slate-300 { color: #e2e8f0 !important; }
+        .a4-page .text-slate-400 { color: #c3cede !important; }
+        .a4-page .text-slate-500 { color: #a9bcd4 !important; }
+        .a4-page .text-slate-600 { color: #8fa6c0 !important; }
+        .a4-page .text-cyan-300 { color: #7df3ff !important; }
+        .a4-page .text-cyan-400 { color: #4de8ff !important; }
+        .editable-field { border-bottom: 1px dashed rgba(125, 243, 255, 0.55) !important; }
+        @media print {
+            body { background: #131e33 !important; }
+            .a4-page { background-color: #131e33 !important; box-shadow: none !important; }
+        }
     </style>
 </head>
 <body>
